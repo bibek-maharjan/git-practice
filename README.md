@@ -1,1 +1,1 @@
-# Git Practice
+Learning Git commands
